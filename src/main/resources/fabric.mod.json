@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cmdblock-viewer",
+  "version": "${version}",
+  "name": "Command Block Viewer",
+  "description": "Lets non-op players read command block commands without editing them.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.cmdviewer.CmdBlockViewer"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
